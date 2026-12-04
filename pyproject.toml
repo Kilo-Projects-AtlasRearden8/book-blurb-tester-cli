@@ -1,0 +1,18 @@
+[project]
+name = "blurb-tester"
+version = "0.1.0"
+description = "Local-first CLI for generating and comparing book-blurb variants against an OpenAI-compatible endpoint (default Ollama)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = {text = "MIT"}
+
+[project.scripts]
+blurb-tester = "blurb_tester.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["blurb_tester*"]
